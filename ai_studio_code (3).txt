@@ -1,0 +1,7 @@
+PORT=3000
+GEMINI_API_KEY=your_google_ai_studio_api_key_here
+GEMINI_MODEL=gemini-3.5-flash-lite
+
+# Optional: Add when ready for payments (Paystack Dashboard -> Settings -> API Keys)
+PAYSTACK_SECRET_KEY=sk_test_your_paystack_secret_key
+PUBLIC_URL=http://localhost:3000
